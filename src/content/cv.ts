@@ -65,7 +65,7 @@ export const cv = {
       role: "Front-End Developer",
       company: "Addicta",
       location: "Egypt",
-      period: "Jan 2024 – Apr 2026",
+      period: "Jan 2025 – May 2026",
       description:
         "Led front-end development across 8+ enterprise-grade projects including SaaS fitness platforms, admin dashboards, ERP systems, and yacht service management apps. Built scalable, modular architectures with React 18/19, TypeScript, and modern state management.",
       highlights: [
@@ -81,7 +81,7 @@ export const cv = {
       role: "Front-End Developer",
       company: "EraaSoft",
       location: "Egypt",
-      period: "Jan 2024 – Jun 2024",
+      period: "Jan 2024 – Dec 2024",
       description:
         "Designed and developed interactive user interfaces using React.js. Created reusable components, integrated RESTful APIs, and collaborated closely with UI/UX designers and backend developers.",
       highlights: [
