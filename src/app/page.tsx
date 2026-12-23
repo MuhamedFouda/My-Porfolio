@@ -5,12 +5,6 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Section } from "@/components/ui/Section";
 import { useState } from "react";
 
-/* Client projects with no public demo: keep them in the default grid, without a link */
-const PROJECTS_WITHOUT_PUBLIC_DEMO: readonly string[] = [
-  "Bask Owner Dashboard",
-  "Bask WebApp",
-];
-
 /* ────────────────────────────────────────────────────────────
    ICONS (inline SVGs to avoid extra dependencies)
 ──────────────────────────────────────────────────────────── */
@@ -104,11 +98,8 @@ export default function Home() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [showAllProjects, setShowAllProjects] = useState(false);
 
-  // Default to showing projects with a live link (plus the client projects
-  // that have no public demo), or the first 4 if none qualify
-  const liveProjects = cv.projects.filter(
-    (p) => p.live || PROJECTS_WITHOUT_PUBLIC_DEMO.includes(p.name),
-  );
+  // Default to showing live projects, or the first 4 if none are live
+  const liveProjects = cv.projects.filter((p) => p.live);
   const defaultProjects = liveProjects.length > 0 ? liveProjects : cv.projects.slice(0, 4);
   const displayedProjects = showAllProjects ? cv.projects : defaultProjects;
 
