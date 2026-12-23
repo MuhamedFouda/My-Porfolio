@@ -92,20 +92,7 @@ export const cv = {
       ],
     },
     {
-      role: "Front-End Developer (Freelance)",
-      company: "Nutrition WebApp",
-      location: "Remote",
-      period: "Jan 2022 – Dec 2022",
-      description:
-        "Built a personal website for a doctor featuring online booking and an admin page for reservations, with Google Maps integration and full responsiveness.",
-      highlights: [
-        "Built online booking and admin reservation system using React.js, Formik, Yup, and Toastify",
-        "Integrated Google Maps for location searches and WhatsApp for communication",
-        "Ensured full responsiveness across all devices",
-      ],
-    },
-    {
-      role: "Front-End Developer (Freelance)",
+      role: "Front-End Developer",
       company: "Twasol",
       location: "Remote",
       period: "Jan 2023 – Nov 2023",
@@ -119,6 +106,19 @@ export const cv = {
     },
     {
       role: "Front-End Developer (Freelance)",
+      company: "Nutrition WebApp",
+      location: "Remote",
+      period: "Jan 2022 – Dec 2022",
+      description:
+        "Built a personal website for a doctor featuring online booking and an admin page for reservations, with Google Maps integration and full responsiveness.",
+      highlights: [
+        "Built online booking and admin reservation system using React.js, Formik, Yup, and Toastify",
+        "Integrated Google Maps for location searches and WhatsApp for communication",
+        "Ensured full responsiveness across all devices",
+      ],
+    },
+    {
+      role: "Front-End Developer",
       company: "TruckLet",
       location: "Remote",
       period: "Jan 2022 – Dec 2022",
