@@ -60,6 +60,16 @@ function IconPhone({ className = "w-5 h-5" }: { className?: string }) {
   );
 }
 
+function IconDownload({ className = "w-4 h-4" }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+      <polyline points="7,10 12,15 17,10" />
+      <line x1="12" y1="3" x2="12" y2="15" />
+    </svg>
+  );
+}
+
 function IconMapPin({ className = "w-5 h-5" }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round">
@@ -68,6 +78,14 @@ function IconMapPin({ className = "w-5 h-5" }: { className?: string }) {
     </svg>
   );
 }
+
+/* ────────────────────────────────────────────────────────────
+   CV DOWNLOAD
+──────────────────────────────────────────────────────────── */
+const CV_FILE = {
+  href: "/Muhamed-Fouda-Frontend-Developer.pdf",
+  name: "Muhamed-Fouda-Frontend-Developer.pdf",
+};
 
 /* ────────────────────────────────────────────────────────────
    NAV LINKS
@@ -213,6 +231,14 @@ export default function Home() {
                 className="inline-flex h-11 items-center gap-2 rounded-lg border border-border px-6 text-sm font-medium text-foreground transition-colors hover:border-border-hover hover:bg-surface"
               >
                 Contact Me
+              </a>
+              <a
+                href={CV_FILE.href}
+                download={CV_FILE.name}
+                className="inline-flex h-11 items-center gap-2 rounded-lg border border-border px-6 text-sm font-medium text-foreground transition-colors hover:border-border-hover hover:bg-surface"
+              >
+                <IconDownload className="h-4 w-4 text-accent" />
+                Download CV
               </a>
             </div>
           </Reveal>
@@ -474,6 +500,15 @@ export default function Home() {
                   GitHub
                 </a>
               </div>
+
+              <a
+                href={CV_FILE.href}
+                download={CV_FILE.name}
+                className="mt-8 inline-flex items-center gap-2 text-sm text-muted underline decoration-border underline-offset-4 transition-colors hover:text-foreground hover:decoration-accent"
+              >
+                <IconDownload className="h-4 w-4" />
+                Download CV (PDF)
+              </a>
             </div>
           </Reveal>
         </Section>
