@@ -95,7 +95,7 @@ export const cv = {
       role: "Front-End Developer (Freelance)",
       company: "Nutrition WebApp",
       location: "Remote",
-      period: "Oct 2023 – Jan 2024",
+      period: "Jan 2022 – Dec 2022",
       description:
         "Built a personal website for a doctor featuring online booking and an admin page for reservations, with Google Maps integration and full responsiveness.",
       highlights: [
@@ -108,7 +108,7 @@ export const cv = {
       role: "Front-End Developer (Freelance)",
       company: "Twasol",
       location: "Remote",
-      period: "Sep 2023 – Nov 2023",
+      period: "Jan 2023 – Nov 2023",
       description:
         "Developed and maintained responsive interfaces with modern design practices, integrating features like Google Maps and contact functionality.",
       highlights: [
@@ -121,7 +121,7 @@ export const cv = {
       role: "Front-End Developer (Freelance)",
       company: "TruckLet",
       location: "Remote",
-      period: "Jan 2023 – Sep 2023",
+      period: "Jan 2022 – Dec 2022",
       description:
         "Worked with clients to meet project requirements and improve brand awareness through web presence.",
       highlights: [
