@@ -5,6 +5,12 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Section } from "@/components/ui/Section";
 import { useState } from "react";
 
+/* Client projects with no public demo: keep them in the default grid, without a link */
+const PROJECTS_WITHOUT_PUBLIC_DEMO: readonly string[] = [
+  "Bask Owner Dashboard",
+  "Bask WebApp",
+];
+
 /* ────────────────────────────────────────────────────────────
    ICONS (inline SVGs to avoid extra dependencies)
 ──────────────────────────────────────────────────────────── */
@@ -98,8 +104,11 @@ export default function Home() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [showAllProjects, setShowAllProjects] = useState(false);
 
-  // Default to showing live projects, or the first 4 if none are live
-  const liveProjects = cv.projects.filter((p) => p.live);
+  // Default to showing projects with a live link (plus the client projects
+  // that have no public demo), or the first 4 if none qualify
+  const liveProjects = cv.projects.filter(
+    (p) => p.live || PROJECTS_WITHOUT_PUBLIC_DEMO.includes(p.name),
+  );
   const defaultProjects = liveProjects.length > 0 ? liveProjects : cv.projects.slice(0, 4);
   const displayedProjects = showAllProjects ? cv.projects : defaultProjects;
 
@@ -359,10 +368,11 @@ export default function Home() {
                           href={project.live}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-dim transition-colors hover:text-foreground"
-                          aria-label={`${project.name} live`}
+                          className="inline-flex shrink-0 items-center gap-1 text-xs font-medium text-blue-400 underline decoration-blue-400/60 underline-offset-2 transition-colors hover:text-blue-300 hover:decoration-blue-300"
+                          aria-label={`${project.name} live demo`}
                         >
-                          <IconExternalLink className="h-4 w-4" />
+                          Live demo
+                          <IconExternalLink className="h-3.5 w-3.5" />
                         </a>
                       )}
                     </div>

@@ -211,7 +211,7 @@ export const cv = {
       ],
       tech: ["React", "MUI", "Firebase", "Google Maps"],
       github: null,
-      live: "https://owner.baskeg.com",
+      live: null, // baskeg.com is offline, no working public link
     },
     {
       name: "Bask WebApp",
@@ -224,7 +224,7 @@ export const cv = {
       ],
       tech: ["React", "MUI", "Firebase", "Google Maps"],
       github: null,
-      live: "https://baskeg.com",
+      live: null, // baskeg.com is offline, no working public link
     },
     {
       name: "Marinoz – Admin Dashboard",
